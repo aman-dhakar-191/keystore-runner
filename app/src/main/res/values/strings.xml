@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Keystore Runner</string>
+    <string name="widget_name">Signing key</string>
+    <string name="widget_description">Start the Generate signing key workflow and see how the last run went.</string>
+</resources>

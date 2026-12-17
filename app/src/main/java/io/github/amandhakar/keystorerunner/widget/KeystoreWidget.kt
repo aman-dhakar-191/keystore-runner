@@ -80,7 +80,7 @@ class KeystoreWidget : GlanceAppWidget() {
                 }
             }
             Row(modifier = GlanceModifier.fillMaxWidth()) {
-                Button("New key", onClick = actionStartActivity<MainActivity>())
+                Button("New key", onClick = actionStartActivity(Intent(context, MainActivity::class.java)))
                 if (record != null) {
                     Spacer(GlanceModifier.width(8.dp))
                     Button("Refresh", onClick = actionRunCallback<RefreshAction>())
